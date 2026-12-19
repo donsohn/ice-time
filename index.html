@@ -7,198 +7,199 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Ice Time">
-<meta name="theme-color" content="#f4f7fb">
+<meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <style>
-  :root { --bg:#f4f7fb; --card:#fff; --ink:#14202e; --mute:#5d6b7c; --line:#e2e8f0; --accent:#1663c7;
-          --green:#1f9d55; --yellow:#d69e00; --red:#d64545; }
+  :root { --bg:#f2f2f7; --card:#fff; --ink:#000; --sub:#3c3c43; --mute:#6c6c70; --line:#d1d1d6;
+          --accent:#0a5bd3; --sel:#000; --selInk:#fff; --amber:#9a5b00; --green:#1a7f37; --yellow:#b07800; --red:#c4271e; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#0e141b; --card:#18212c; --ink:#e8eef5; --mute:#93a1b2; --line:#263241; --accent:#5aa2ff; }
+    :root { --bg:#000; --card:#1c1c1e; --ink:#fff; --sub:#ebebf5; --mute:#a1a1a6; --line:#38383a;
+            --accent:#4c9dff; --sel:#fff; --selInk:#000; --amber:#ffb340; --green:#32d74b; --yellow:#ffd60a; --red:#ff6961; }
   }
-  * { box-sizing:border-box; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
   body { margin:0; background:var(--bg); color:var(--ink);
-         font:16px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-         padding: env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 24px); }
-  header { position:sticky; top:0; z-index:2; background:var(--bg); padding:12px 16px 8px; border-bottom:1px solid var(--line); }
-  h1 { font-size:22px; margin:0 0 8px; display:flex; justify-content:space-between; align-items:baseline; }
-  h1 small { font-size:12px; font-weight:400; color:var(--mute); }
-  .row { display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; scrollbar-width:none; }
-  .row::-webkit-scrollbar { display:none; }
-  button.chip { flex:none; border:1px solid var(--line); background:var(--card); color:var(--ink);
-         border-radius:999px; padding:7px 13px; font-size:15px; }
-  button.chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
-  main { padding:8px 12px; }
-  .day { font-size:13px; font-weight:600; color:var(--mute); text-transform:uppercase; letter-spacing:.04em; margin:16px 4px 6px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:8px;
-          display:grid; grid-template-columns:1fr auto; gap:2px 10px; }
-  .card.now { border-color:var(--accent); }
-  .time { font-weight:650; font-size:17px; }
-  .rink { font-weight:600; }
-  .meta { color:var(--mute); font-size:14px; grid-column:1 / -1; }
-  .tags { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
-  .tag { font-size:12.5px; border-radius:6px; padding:2px 7px; background:var(--bg); border:1px solid var(--line); }
-  .tag.squeeze { border-color:var(--yellow); }
-  .tag.live { background:var(--accent); color:#fff; border-color:var(--accent); }
-  .drive { text-align:right; font-weight:600; white-space:nowrap; }
-  .drive a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:500; display:block; }
-  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:4px; }
-  .dot.green { background:var(--green); } .dot.yellow { background:var(--yellow); } .dot.red { background:var(--red); }
-  .empty { text-align:center; color:var(--mute); padding:40px 20px; }
-  footer { color:var(--mute); font-size:12px; text-align:center; padding:16px; }
+         font:17px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         padding-bottom: calc(env(safe-area-inset-bottom) + 24px); }
+  header { position:sticky; top:0; z-index:2; background:var(--card); border-bottom:1px solid var(--line);
+           padding: calc(env(safe-area-inset-top) + 10px) 0 12px; }
+  h1 { font-size:22px; font-weight:700; margin:0 16px 8px; }
+  .days { display:flex; gap:8px; overflow-x:auto; padding:0 16px 2px; scrollbar-width:none; }
+  .days::-webkit-scrollbar { display:none; }
+  .day { flex:none; width:50px; border:1px solid var(--line); background:var(--card); color:var(--ink);
+         border-radius:12px; padding:4px 0; text-align:center; font:inherit; }
+  .day b { display:block; font-size:18px; }
+  .day span { font-size:11px; color:var(--mute); text-transform:uppercase; }
+  .day[aria-pressed="true"] { background:var(--sel); border-color:var(--sel); color:var(--selInk); }
+  .day[aria-pressed="true"] span { color:var(--selInk); }
+  .times { display:flex; align-items:center; gap:8px; margin:10px 16px 0; font-size:17px; }
+  .times select { font:inherit; font-weight:600; color:var(--ink); background:var(--bg); border:0;
+                  border-radius:10px; padding:8px 10px; -webkit-appearance:none; appearance:none; }
+  .times .any { margin-left:auto; font:inherit; font-size:15px; color:var(--accent); background:none; border:0; padding:8px 0; }
+  .opts { display:flex; gap:14px; overflow-x:auto; white-space:nowrap; scrollbar-width:none; margin:10px 0 0; padding:0 16px; font-size:15px; color:var(--sub); }
+  .opts label { display:flex; align-items:center; gap:6px; }
+  .opts::-webkit-scrollbar { display:none; }
+  .opts input { width:18px; height:18px; accent-color:var(--accent); margin:0; }
+
+  .count { margin:18px 20px 6px; font-size:14px; color:var(--mute); }
+  ul { list-style:none; margin:0 12px; padding:0; background:var(--card); border-radius:14px; overflow:hidden; }
+  li + li { border-top:1px solid var(--line); }
+  li a { display:block; padding:12px 16px; color:inherit; text-decoration:none; }
+  .top { display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .t { font-size:19px; font-weight:700; }
+  .t .end { font-weight:400; color:var(--mute); }
+  .drive { font-size:16px; font-weight:600; white-space:nowrap; color:var(--sub); }
+  .live { display:inline-block; font-size:12px; font-weight:700; color:#fff; background:var(--accent);
+          border-radius:5px; padding:1px 6px; margin-left:6px; vertical-align:2px; }
+  .name { font-size:18px; font-weight:650; margin-top:2px; }
+  .what { color:var(--sub); font-size:15px; margin-top:1px; }
+  .info { color:var(--mute); font-size:15px; margin-top:2px; }
+  .squeeze { color:var(--amber); font-size:15px; font-weight:600; margin-top:2px; }
+  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:1px; }
+  .green { background:var(--green); } .yellow { background:var(--yellow); } .red { background:var(--red); }
+  .empty { text-align:center; color:var(--sub); padding:48px 24px; font-size:17px; }
+  footer { color:var(--mute); font-size:13px; text-align:center; padding:20px 24px; }
 </style>
 </head>
 <body>
 <header>
-  <h1>Ice Time <small id="updated"></small></h1>
-  <div class="row" id="when"></div>
-  <div class="row" id="what"></div>
+  <h1>Ice Time</h1>
+  <div class="days" id="days"></div>
+  <div class="times">
+    <select id="from" aria-label="From"></select> to <select id="to" aria-label="To"></select>
+    <button class="any" id="allday">All day</button>
+  </div>
+  <div class="opts" id="opts"></div>
 </header>
+<div class="count" id="count"></div>
 <main id="list"><p class="empty">Loading…</p></main>
-<footer>Drive times are estimates from near Runnymede and Bloor. Always confirm on the rink’s page — outdoor rinks close for weather.</footer>
+<footer>Tap a session for directions. Drive times are estimates from near Runnymede and Bloor.<br>Outdoor rinks can close for weather — check the City’s page before you go.<br><span id="updated"></span></footer>
 
 <script>
-const KIDS = [5, 8];           // ages we're finding ice for
-const HOME_AGE = 40;           // "me too" adult
-const WINDOWS = [
-  { id: "now", label: "Next 4 hrs" },
-  { id: "today", label: "Today" },
-  { id: "tomorrow", label: "Tomorrow" },
-  { id: "weekend", label: "Weekend" },
-  { id: "week", label: "7 days" },
+const KIDS = [5, 8];        // ages we're finding ice for
+const ADULT = 40;           // "Me too"
+const OPTS = [
+  { id: "shinny", label: "Shinny" },
+  { id: "stick", label: "Stick & puck" },
+  { id: "skate", label: "Public skate" },
+  { id: "me", label: "Adult sessions" },
+  { id: "all", label: "More rinks" },
 ];
-const FILTERS = [
-  { id: "shinny", label: "🏒 Shinny" },
-  { id: "stick", label: "🥅 Stick & Puck" },
-  { id: "skate", label: "⛸️ Skate" },
-  { id: "me", label: "🧔 Me too" },
-  { id: "all", label: "Other rinks" },
-];
+const PARKING = { green: "Easy parking", yellow: "Some parking", red: "Hard parking" };
 
-const state = Object.assign({ win: "now", shinny: true, stick: true, skate: false, me: false, all: false },
-  JSON.parse(localStorage.getItem("ice-prefs") || "{}"));
-const save = () => localStorage.setItem("ice-prefs", JSON.stringify(state));
+const prefs = Object.assign({ shinny: true, stick: true, skate: false, me: false, all: false },
+  JSON.parse(localStorage.getItem("ice-prefs2") || "{}"));
+const savePrefs = () => localStorage.setItem("ice-prefs2", JSON.stringify(prefs));
 
-// Straight-line km → rough city drive minutes (roads ~1.35× crow-flies, ~28 km/h, +2 min to park).
+// Day + time window aren't saved: every open starts at "today, from now, next 4 hours".
+const nowHour = () => new Date().getHours();
+const view = { day: 0, from: nowHour(), to: Math.min(nowHour() + 4, 24) };
+
 function driveMin(home, r) {
-  const R = 6371, toRad = (d) => d * Math.PI / 180;
-  const dLat = toRad(r.lat - home.lat), dLon = toRad(r.lon - home.lon);
-  const a = Math.sin(dLat/2)**2 + Math.cos(toRad(home.lat)) * Math.cos(toRad(r.lat)) * Math.sin(dLon/2)**2;
+  const R = 6371, rad = (d) => d * Math.PI / 180;
+  const a = Math.sin(rad(r.lat - home.lat) / 2) ** 2 +
+    Math.cos(rad(home.lat)) * Math.cos(rad(r.lat)) * Math.sin(rad(r.lon - home.lon) / 2) ** 2;
   const km = 2 * R * Math.asin(Math.sqrt(a));
-  return Math.round(km * 1.35 / 28 * 60 + 2);
+  return Math.round(km * 1.35 / 28 * 60 + 2); // roads ~1.35× straight line, ~28 km/h, +2 min to park
 }
 
-const fits = (s, age) => (s.ageMin == null || s.ageMin <= age) && (s.ageMax == null || s.ageMax >= age);
-
-function windowRange(id, now) {
-  const d0 = new Date(now); d0.setHours(0,0,0,0);
-  const day = (n) => { const d = new Date(d0); d.setDate(d.getDate() + n); return d; };
-  switch (id) {
-    case "now": return [now, new Date(+now + 4 * 3600e3)];
-    case "today": return [now, day(1)];
-    case "tomorrow": return [day(1), day(2)];
-    case "weekend": {
-      const dow = now.getDay(); // Sat=6, Sun=0
-      const sat = dow === 0 ? day(-1) : day((6 - dow) % 7);
-      return [new Date(Math.max(sat, now)), new Date(+sat + 2 * 86400e3)];
-    }
-    default: return [now, day(7)];
-  }
-}
-
-const fmtTime = (d) => d.toLocaleTimeString("en-CA", { hour: "numeric", minute: "2-digit" }).replace(/\s?([ap])\.?m\.?/i, (_, x) => x.toLowerCase() + "m");
-const fmtDay = (d, now) => {
-  const a = new Date(d); a.setHours(0,0,0,0); const b = new Date(now); b.setHours(0,0,0,0);
-  const diff = Math.round((a - b) / 86400e3);
-  if (diff === 0) return "Today";
-  if (diff === 1) return "Tomorrow";
-  return d.toLocaleDateString("en-CA", { weekday: "long", month: "short", day: "numeric" });
-};
-function kidLabel(k5, k8) {
-  if (k5 === "yes" && k8 === "yes") return "Both kids";
-  const parts = [];
-  if (k8 !== "no") parts.push(k8 === "yes" ? "8yo ✓" : "8yo might squeeze in");
-  if (k5 !== "no") parts.push(k5 === "yes" ? "5yo ✓" : "5yo might squeeze in");
-  return parts.join(" · ") || "Adult";
-}
-const ACT = { shinny: "Shinny", stick: "Stick & Puck", skate: "Skate" };
+const hourLabel = (h) => h === 0 || h === 24 ? "12 AM" : h === 12 ? "12 PM" : h < 12 ? `${h} AM` : `${h - 12} PM`;
+const fmt = (d) => d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+const dayDate = (n) => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + n); return d; };
+const inRange = (s, age) => (s.ageMin == null || s.ageMin <= age) && (s.ageMax == null || s.ageMax >= age);
+// Loose ages: "yes" if in range, "squeeze" if up to 2 years under the minimum.
+const fit = (s, age) => inRange(s, age) ? "yes"
+  : (s.ageMin != null && s.ageMin - age <= 2 && (s.ageMax == null || s.ageMax >= age)) ? "squeeze" : "no";
+
+function ageText(s) {
+  if (!s.ageMin && s.ageMax == null) return "all ages";
+  if (s.ageMax == null) return `ages ${s.ageMin}+`;
+  if (!s.ageMin) return `up to age ${s.ageMax}`;
+  return `ages ${s.ageMin}–${s.ageMax}`;
+}
+
+function buildControls() {
+  document.getElementById("days").innerHTML = Array.from({ length: 7 }, (_, i) => {
+    const d = dayDate(i);
+    const top = i === 0 ? "Today" : d.toLocaleDateString("en-US", { weekday: "short" });
+    return `<button class="day" data-day="${i}" aria-pressed="${view.day === i}"><span>${top}</span><b>${d.getDate()}</b></button>`;
+  }).join("");
+  const opt = (h, sel) => `<option value="${h}"${h === sel ? " selected" : ""}>${hourLabel(h)}</option>`;
+  document.getElementById("from").innerHTML = Array.from({ length: 24 }, (_, h) => opt(h, view.from)).join("");
+  document.getElementById("to").innerHTML = Array.from({ length: 24 }, (_, h) => opt(h + 1, view.to)).join("");
+  const hasAct = (id) => !DATA || !["shinny","stick","skate"].includes(id) || DATA.sessions.some((s) => s.activity === id);
+  document.getElementById("opts").innerHTML = OPTS.filter((o) => hasAct(o.id)).map((o) =>
+    `<label><input type="checkbox" data-opt="${o.id}"${prefs[o.id] ? " checked" : ""}> ${o.label}</label>`).join("");
+}
 
 let DATA;
 function render() {
-  const now = new Date();
-  const chip = (id, label, on, fn) => `<button class="chip" aria-pressed="${on}" data-id="${id}">${label}</button>`;
-  document.getElementById("when").innerHTML = WINDOWS.map((w) => chip(w.id, w.label, state.win === w.id)).join("");
-  const hasAct = (id) => !DATA || !ACT[id] || DATA.sessions.some((s) => s.activity === id);
-  document.getElementById("what").innerHTML = FILTERS.filter((f) => hasAct(f.id)).map((f) => chip(f.id, f.label, !!state[f.id])).join("");
+  buildControls();
   if (!DATA) return;
-
+  const now = new Date();
   const { home, rinks, sessions, generatedAt } = DATA;
   document.getElementById("updated").textContent = generatedAt
-    ? "updated " + new Date(generatedAt).toLocaleDateString("en-CA", { month: "short", day: "numeric" }) : "";
+    ? "Schedule updated " + new Date(generatedAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
   const rinkById = Object.fromEntries(rinks.map((r) => [r.id, { ...r, drive: driveMin(home, r) }]));
-  const [from, to] = windowRange(state.win, now);
+  const base = dayDate(view.day);
+  const from = new Date(+base + view.from * 3600e3), to = new Date(+base + view.to * 3600e3);
+  const hasAct = (id) => sessions.some((s) => s.activity === id);
 
-  const rows = sessions.map((s) => {
-    const r = rinkById[s.rink]; if (!r) return null;
+  const rows = [];
+  for (const s of sessions) {
+    const r = rinkById[s.rink]; if (!r) continue;
     const start = new Date(s.start), end = new Date(s.end);
-    if (end <= from || start >= to) return null;
-    if (!state[s.activity] && hasAct(s.activity)) return null;
-    if (!r.watch && !state.all) return null;
-    // Loose ages: a kid "fits" if within the range; "might squeeze in" if up to 2 yrs under the minimum.
-    const fit = (age) => fits(s, age) ? "yes" : (s.ageMin != null && s.ageMin - age <= 2 && (s.ageMax == null || s.ageMax >= age)) ? "squeeze" : "no";
-    const k5 = fit(KIDS[0]), k8 = fit(KIDS[1]);
-    const me = fits(s, HOME_AGE);
-    if (k5 === "no" && k8 === "no" && !(state.me && me)) return null;
-    const kid5 = k5 === "yes", kid8 = k8 === "yes", squeeze = k5 === "squeeze" || k8 === "squeeze";
-    return { s, r, k5, k8, start, end, kid5, kid8, squeeze, live: start <= now && end > now };
-  }).filter(Boolean);
+    if (end <= from || start >= to || end <= now) continue;
+    if (!prefs[s.activity] && hasAct(s.activity)) continue;
+    if (!r.watch && !prefs.all) continue;
+    const k5 = fit(s, KIDS[0]), k8 = fit(s, KIDS[1]);
+    if (k5 === "no" && k8 === "no" && !(prefs.me && inRange(s, ADULT))) continue;
+    rows.push({ s, r, start, end, k5, k8 });
+  }
+  rows.sort((a, b) => (a.start - b.start) || (a.r.drive - b.r.drive));
 
-  // Group by day; within a day, closest first, then earliest.
-  rows.sort((a, b) => a.start.toDateString() === b.start.toDateString()
-    ? (a.r.drive - b.r.drive) || (a.start - b.start) : a.start - b.start);
-
+  const label = view.day === 0 ? "today" : base.toLocaleDateString("en-US", { weekday: "long" });
+  document.getElementById("count").textContent =
+    `${rows.length} session${rows.length === 1 ? "" : "s"} ${label}, ${hourLabel(view.from)}–${hourLabel(view.to)}`;
   const list = document.getElementById("list");
   if (!rows.length) {
-    list.innerHTML = `<p class="empty">Nothing in this window.<br>Try a wider time range${state.all ? "" : " or turn on “Other rinks”"}.</p>`;
+    list.innerHTML = `<p class="empty">Nothing in this time window.<br>Try a wider time range${prefs.all ? "" : " or tick “More rinks”"}.</p>`;
     return;
   }
-  let html = "", lastDay = "";
-  for (const x of rows) {
-    const day = fmtDay(x.start, now);
-    if (day !== lastDay) { html += `<div class="day">${day}</div>`; lastDay = day; }
-    const age = !x.s.ageMin && x.s.ageMax == null ? "All ages"
-      : x.s.ageMax == null ? `${x.s.ageMin}+` : `Ages ${x.s.ageMin ?? 0}–${x.s.ageMax}`;
-    const who = kidLabel(x.k5, x.k8);
-    html += `<div class="card${x.live ? " now" : ""}">
-      <div><div class="time">${fmtTime(x.start)} – ${fmtTime(x.end)}</div><div class="rink">${esc(x.r.name)}</div></div>
-      <div class="drive">🚗 ${x.r.drive} min<a href="https://maps.apple.com/?daddr=${x.r.lat},${x.r.lon}&dirflg=d">Directions</a></div>
-      <div class="meta">${esc(x.s.title)} · ${x.r.type === "indoor" ? "Indoor" : "Outdoor"}</div>
-      <div class="tags">
-        ${x.live ? `<span class="tag live">On now</span>` : ""}
-        <span class="tag">${ACT[x.s.activity]}</span>
-        <span class="tag">${age}</span>
-        <span class="tag${x.squeeze ? " squeeze" : ""}">${who}</span>
-        <span class="tag" title="${esc(x.r.parkingNote || "")}"><span class="dot ${x.r.parking}"></span>${esc(x.r.parkingNote || x.r.parking)}</span>
-        ${x.s.price ? `<span class="tag">${esc(x.s.price)}</span>` : ""}
-        ${x.s.url ? `<a class="tag" href="${esc(x.s.url)}">Book ↗</a>` : ""}
-      </div></div>`;
-  }
-  list.innerHTML = html;
+  list.innerHTML = "<ul>" + rows.map((x) => {
+    const live = x.start <= now && x.end > now;
+    const notes = [];
+    if (x.k8 === "squeeze") notes.push("8yo might squeeze in");
+    if (x.k5 === "squeeze") notes.push("5yo might squeeze in");
+    if (x.k5 === "no" && x.k8 !== "no") notes.push("Too young for 5yo");
+    return `<li><a href="https://maps.apple.com/?daddr=${x.r.lat},${x.r.lon}&dirflg=d">
+      <div class="top"><div class="t">${fmt(x.start)} <span class="end">– ${fmt(x.end)}</span>${live ? `<span class="live">ON NOW</span>` : ""}</div>
+        <div class="drive">🚗 ${x.r.drive} min</div></div>
+      <div class="name">${esc(x.r.name)}</div>
+      <div class="what">${esc(x.s.title)} · ${ageText(x.s)}</div>
+      <div class="info"><span class="dot ${x.r.parking}"></span>${PARKING[x.r.parking]} · ${x.r.type === "indoor" ? "Indoor" : "Outdoor"}</div>
+      ${notes.length ? `<div class="squeeze">${notes.join(" · ")}</div>` : ""}
+    </a></li>`;
+  }).join("") + "</ul>";
 }
 
 document.addEventListener("click", (e) => {
-  const b = e.target.closest("button.chip"); if (!b) return;
-  const id = b.dataset.id;
-  if (WINDOWS.some((w) => w.id === id)) state.win = id; else state[id] = !state[id];
-  save(); render();
+  const d = e.target.closest("[data-day]");
+  if (d) { view.day = +d.dataset.day; if (view.day > 0 && view.from === nowHour()) { view.from = 9; view.to = 21; } render(); return; }
+  if (e.target.id === "allday") { view.from = view.day === 0 ? nowHour() : 6; view.to = 24; render(); }
+});
+document.addEventListener("change", (e) => {
+  if (e.target.dataset.opt) { prefs[e.target.dataset.opt] = e.target.checked; savePrefs(); render(); return; }
+  if (e.target.id === "from") { view.from = +e.target.value; if (view.to <= view.from) view.to = Math.min(view.from + 2, 24); render(); }
+  if (e.target.id === "to") { view.to = +e.target.value; if (view.to <= view.from) view.from = Math.max(view.to - 2, 0); render(); }
 });
 
 Promise.all([fetch("data/rinks.json").then((r) => r.json()), fetch("data/sessions.json", { cache: "no-cache" }).then((r) => r.json())])
   .then(([rk, ss]) => { DATA = { home: rk.home, rinks: rk.rinks, sessions: ss.sessions, generatedAt: ss.generatedAt }; render(); })
-  .catch(() => { document.getElementById("list").innerHTML = `<p class="empty">Couldn’t load schedule.</p>`; });
+  .catch(() => { document.getElementById("list").innerHTML = `<p class="empty">Couldn’t load the schedule.</p>`; });
 render();
-setInterval(render, 60e3);
+setInterval(() => { if (!document.querySelector("select:focus")) render(); }, 60e3);
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 </body>
