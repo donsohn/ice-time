@@ -1,0 +1,311 @@
+{
+ "home": {
+  "label": "Near Runnymede and Bloor",
+  "lat": 43.6513,
+  "lon": -79.476
+ },
+ "_note": "match = exact City of Toronto location names. Coordinates are approximate. parking: green = easy, yellow = some hunting, red = tough. Edit freely.",
+ "rinks": [
+  {
+   "id": "high-park",
+   "name": "High Park",
+   "match": [
+    "High Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.649,
+   "lon": -79.463,
+   "parking": "yellow",
+   "parkingNote": "Park lots inside High Park; busy on weekends"
+  },
+  {
+   "id": "rennie",
+   "name": "Rennie Park",
+   "match": [
+    "Rennie Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6455,
+   "lon": -79.4836,
+   "parking": "yellow",
+   "parkingNote": "Small lot off Rennie Terrace + side streets"
+  },
+  {
+   "id": "campbell",
+   "name": "Campbell Avenue Park",
+   "match": [
+    "Campbell Avenue Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.664,
+   "lon": -79.4465,
+   "parking": "yellow",
+   "parkingNote": "Residential side streets"
+  },
+  {
+   "id": "earlscourt",
+   "name": "Earlscourt (Giovanni Caboto)",
+   "match": [
+    "Earlscourt Park",
+    "Giovanni Caboto Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.678,
+   "lon": -79.448,
+   "parking": "yellow",
+   "parkingNote": "Lot at Earlscourt Park; fills up for hockey"
+  },
+  {
+   "id": "dufferin-grove",
+   "name": "Dufferin Grove",
+   "match": [
+    "Dufferin Grove Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6553,
+   "lon": -79.4317,
+   "parking": "red",
+   "parkingNote": "Street only, Green P across Dufferin"
+  },
+  {
+   "id": "christie-pits",
+   "name": "Christie Pits",
+   "match": [
+    "Christie Pits Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.664,
+   "lon": -79.4205,
+   "parking": "red",
+   "parkingNote": "Street permit area; tough evenings"
+  },
+  {
+   "id": "wallace-emerson",
+   "name": "Wallace Emerson",
+   "match": [
+    "Wallace Emerson Park",
+    "Wallace Emerson Community Recreation Centre"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6655,
+   "lon": -79.439,
+   "parking": "yellow",
+   "parkingNote": "Community centre lot / Galleria area"
+  },
+  {
+   "id": "lambton-kingsway",
+   "name": "Lambton–Kingsway",
+   "match": [
+    "Lambton - Kingsway Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6555,
+   "lon": -79.5085,
+   "parking": "green",
+   "parkingNote": "Quiet residential streets"
+  },
+  {
+   "id": "queensway",
+   "name": "Queensway",
+   "match": [
+    "Queensway Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6295,
+   "lon": -79.505,
+   "parking": "green",
+   "parkingNote": "On-site lot"
+  },
+  {
+   "id": "westway",
+   "name": "Westway",
+   "match": [
+    "Westway Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.686,
+   "lon": -79.548,
+   "parking": "green",
+   "parkingNote": "On-site lot"
+  },
+  {
+   "id": "valleyfield",
+   "name": "Valleyfield",
+   "match": [
+    "Valleyfield Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.685,
+   "lon": -79.529,
+   "parking": "green",
+   "parkingNote": "Park lot / quiet streets"
+  },
+  {
+   "id": "prince-of-wales",
+   "name": "Prince of Wales",
+   "match": [
+    "Prince of Wales Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6,
+   "lon": -79.504,
+   "parking": "green",
+   "parkingNote": "Quiet residential streets"
+  },
+  {
+   "id": "buttonwood",
+   "name": "Buttonwood",
+   "match": [
+    "Buttonwood Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6865,
+   "lon": -79.5165,
+   "parking": "green",
+   "parkingNote": "Quiet residential streets"
+  },
+  {
+   "id": "humber-valley",
+   "name": "Humber Valley Park",
+   "match": [
+    "Humber Valley Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.6625,
+   "lon": -79.52,
+   "parking": "green",
+   "parkingNote": "Park lot"
+  },
+  {
+   "id": "west-deane",
+   "name": "West Deane Park",
+   "match": [
+    "West Deane Park"
+   ],
+   "type": "outdoor",
+   "watch": true,
+   "lat": 43.66,
+   "lon": -79.562,
+   "parking": "green",
+   "parkingNote": "Park lot"
+  },
+  {
+   "id": "chris-tonks",
+   "name": "Chris Tonks Arena",
+   "match": [
+    "Chris Tonks Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.69,
+   "lon": -79.488,
+   "parking": "green",
+   "parkingNote": "Arena lot"
+  },
+  {
+   "id": "central-arena",
+   "name": "Central Arena",
+   "match": [
+    "Central Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.646,
+   "lon": -79.5275,
+   "parking": "green",
+   "parkingNote": "Arena lot"
+  },
+  {
+   "id": "lambton-arena",
+   "name": "Lambton Arena",
+   "match": [
+    "Lambton Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.6625,
+   "lon": -79.501,
+   "parking": "green",
+   "parkingNote": "Arena lot"
+  },
+  {
+   "id": "mimico-arena",
+   "name": "Mimico Arena",
+   "match": [
+    "Mimico Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.615,
+   "lon": -79.4985,
+   "parking": "green",
+   "parkingNote": "Arena lot"
+  },
+  {
+   "id": "trinity-bellwoods",
+   "name": "Trinity Bellwoods",
+   "match": [
+    "Trinity Bellwoods Park"
+   ],
+   "type": "outdoor",
+   "watch": false,
+   "lat": 43.6475,
+   "lon": -79.414,
+   "parking": "red",
+   "parkingNote": "Street only, very busy"
+  },
+  {
+   "id": "dennis-flynn",
+   "name": "Dennis Flynn Park",
+   "match": [
+    "Dennis Flynn Park"
+   ],
+   "type": "outdoor",
+   "watch": false,
+   "lat": 43.639,
+   "lon": -79.564,
+   "parking": "green",
+   "parkingNote": "Park lot"
+  },
+  {
+   "id": "cedarvale",
+   "name": "Cedarvale Park",
+   "match": [
+    "Cedarvale Park"
+   ],
+   "type": "outdoor",
+   "watch": false,
+   "lat": 43.689,
+   "lon": -79.425,
+   "parking": "yellow",
+   "parkingNote": "Side streets"
+  },
+  {
+   "id": "george-bell",
+   "name": "George Bell Arena",
+   "match": [
+    "George Bell Arena"
+   ],
+   "type": "indoor",
+   "watch": false,
+   "lat": 43.6685,
+   "lon": -79.4775,
+   "parking": "green",
+   "parkingNote": "Arena lot"
+  }
+ ]
+}
