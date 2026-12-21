@@ -4,7 +4,7 @@
   "lat": 43.6513,
   "lon": -79.476
  },
- "_note": "match = exact City of Toronto location names. Coordinates are approximate. parking: green = easy, yellow = some hunting, red = tough. Edit freely.",
+ "_note": "match = exact City of Toronto location names; cityId = City location id (rink page + alerts). Coordinates from the City. parking: green = easy, yellow = some hunting, red = tough. Edit freely.",
  "rinks": [
   {
    "id": "high-park",
@@ -14,10 +14,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.649,
-   "lon": -79.463,
+   "lat": 43.6468,
+   "lon": -79.46284,
    "parking": "yellow",
-   "parkingNote": "Park lots inside High Park; busy on weekends"
+   "parkingNote": "Park lots inside High Park; busy on weekends",
+   "cityId": 77
   },
   {
    "id": "rennie",
@@ -27,10 +28,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6455,
-   "lon": -79.4836,
+   "lat": 43.64259,
+   "lon": -79.47225,
    "parking": "yellow",
-   "parkingNote": "Small lot off Rennie Terrace + side streets"
+   "parkingNote": "Small lot off Rennie Terrace + side streets",
+   "cityId": 181
   },
   {
    "id": "campbell",
@@ -40,10 +42,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.664,
-   "lon": -79.4465,
+   "lat": 43.66359,
+   "lon": -79.4483,
    "parking": "yellow",
-   "parkingNote": "Residential side streets"
+   "parkingNote": "Residential side streets",
+   "cityId": 1053
   },
   {
    "id": "earlscourt",
@@ -54,10 +57,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.678,
-   "lon": -79.448,
+   "lat": 43.67362,
+   "lon": -79.4515,
    "parking": "yellow",
-   "parkingNote": "Lot at Earlscourt Park; fills up for hockey"
+   "parkingNote": "Lot at Earlscourt Park; fills up for hockey",
+   "cityId": 514
   },
   {
    "id": "dufferin-grove",
@@ -67,10 +71,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6553,
-   "lon": -79.4317,
+   "lat": 43.6563,
+   "lon": -79.43249,
    "parking": "red",
-   "parkingNote": "Street only, Green P across Dufferin"
+   "parkingNote": "Street only, Green P across Dufferin",
+   "cityId": 87
   },
   {
    "id": "christie-pits",
@@ -80,10 +85,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.664,
-   "lon": -79.4205,
+   "lat": 43.66467,
+   "lon": -79.42079,
    "parking": "red",
-   "parkingNote": "Street permit area; tough evenings"
+   "parkingNote": "Street permit area; tough evenings",
+   "cityId": 196
   },
   {
    "id": "wallace-emerson",
@@ -94,10 +100,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6655,
-   "lon": -79.439,
+   "lat": 43.66678,
+   "lon": -79.44051,
    "parking": "yellow",
-   "parkingNote": "Community centre lot / Galleria area"
+   "parkingNote": "Community centre lot / Galleria area",
+   "cityId": 260
   },
   {
    "id": "lambton-kingsway",
@@ -107,10 +114,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6555,
-   "lon": -79.5085,
+   "lat": 43.65758,
+   "lon": -79.50781,
    "parking": "green",
-   "parkingNote": "Quiet residential streets"
+   "parkingNote": "Quiet residential streets",
+   "cityId": 847
   },
   {
    "id": "queensway",
@@ -120,10 +128,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6295,
-   "lon": -79.505,
+   "lat": 43.62726,
+   "lon": -79.5064,
    "parking": "green",
-   "parkingNote": "On-site lot"
+   "parkingNote": "On-site lot",
+   "cityId": 861
   },
   {
    "id": "westway",
@@ -133,10 +142,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.686,
-   "lon": -79.548,
+   "lat": 43.68777,
+   "lon": -79.54152,
    "parking": "green",
-   "parkingNote": "On-site lot"
+   "parkingNote": "On-site lot",
+   "cityId": 874
   },
   {
    "id": "valleyfield",
@@ -146,10 +156,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.685,
-   "lon": -79.529,
+   "lat": 43.69471,
+   "lon": -79.53344,
    "parking": "green",
-   "parkingNote": "Park lot / quiet streets"
+   "parkingNote": "Park lot / quiet streets",
+   "cityId": 812
   },
   {
    "id": "prince-of-wales",
@@ -159,10 +170,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6,
-   "lon": -79.504,
+   "lat": 43.59884,
+   "lon": -79.49878,
    "parking": "green",
-   "parkingNote": "Quiet residential streets"
+   "parkingNote": "Quiet residential streets",
+   "cityId": 924
   },
   {
    "id": "buttonwood",
@@ -172,10 +184,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6865,
-   "lon": -79.5165,
+   "lat": 43.68204,
+   "lon": -79.52089,
    "parking": "green",
-   "parkingNote": "Quiet residential streets"
+   "parkingNote": "Quiet residential streets",
+   "cityId": 813
   },
   {
    "id": "humber-valley",
@@ -185,10 +198,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.6625,
-   "lon": -79.52,
+   "lat": 43.665,
+   "lon": -79.52514,
    "parking": "green",
-   "parkingNote": "Park lot"
+   "parkingNote": "Park lot",
+   "cityId": 1012
   },
   {
    "id": "west-deane",
@@ -198,10 +212,11 @@
    ],
    "type": "outdoor",
    "watch": true,
-   "lat": 43.66,
-   "lon": -79.562,
+   "lat": 43.664,
+   "lon": -79.56349,
    "parking": "green",
-   "parkingNote": "Park lot"
+   "parkingNote": "Park lot",
+   "cityId": 873
   },
   {
    "id": "chris-tonks",
@@ -211,10 +226,11 @@
    ],
    "type": "indoor",
    "watch": true,
-   "lat": 43.69,
-   "lon": -79.488,
+   "lat": 43.68767,
+   "lon": -79.47887,
    "parking": "green",
-   "parkingNote": "Arena lot"
+   "parkingNote": "Arena lot",
+   "cityId": 476
   },
   {
    "id": "central-arena",
@@ -224,10 +240,11 @@
    ],
    "type": "indoor",
    "watch": true,
-   "lat": 43.646,
-   "lon": -79.5275,
+   "lat": 43.64855,
+   "lon": -79.52027,
    "parking": "green",
-   "parkingNote": "Arena lot"
+   "parkingNote": "Arena lot",
+   "cityId": 824
   },
   {
    "id": "lambton-arena",
@@ -237,10 +254,11 @@
    ],
    "type": "indoor",
    "watch": true,
-   "lat": 43.6625,
-   "lon": -79.501,
+   "lat": 43.66496,
+   "lon": -79.50589,
    "parking": "green",
-   "parkingNote": "Arena lot"
+   "parkingNote": "Arena lot",
+   "cityId": 479
   },
   {
    "id": "mimico-arena",
@@ -250,10 +268,11 @@
    ],
    "type": "indoor",
    "watch": true,
-   "lat": 43.615,
-   "lon": -79.4985,
+   "lat": 43.61233,
+   "lon": -79.49879,
    "parking": "green",
-   "parkingNote": "Arena lot"
+   "parkingNote": "Arena lot",
+   "cityId": 802
   },
   {
    "id": "trinity-bellwoods",
@@ -263,10 +282,11 @@
    ],
    "type": "outdoor",
    "watch": false,
-   "lat": 43.6475,
-   "lon": -79.414,
+   "lat": 43.64779,
+   "lon": -79.4143,
    "parking": "red",
-   "parkingNote": "Street only, very busy"
+   "parkingNote": "Street only, very busy",
+   "cityId": 241
   },
   {
    "id": "dennis-flynn",
@@ -276,10 +296,11 @@
    ],
    "type": "outdoor",
    "watch": false,
-   "lat": 43.639,
-   "lon": -79.564,
+   "lat": 43.64071,
+   "lon": -79.56609,
    "parking": "green",
-   "parkingNote": "Park lot"
+   "parkingNote": "Park lot",
+   "cityId": 2642
   },
   {
    "id": "cedarvale",
@@ -289,10 +310,11 @@
    ],
    "type": "outdoor",
    "watch": false,
-   "lat": 43.689,
-   "lon": -79.425,
+   "lat": 43.69204,
+   "lon": -79.42935,
    "parking": "yellow",
-   "parkingNote": "Side streets"
+   "parkingNote": "Side streets",
+   "cityId": 629
   },
   {
    "id": "george-bell",
@@ -302,10 +324,11 @@
    ],
    "type": "indoor",
    "watch": false,
-   "lat": 43.6685,
-   "lon": -79.4775,
+   "lat": 43.66844,
+   "lon": -79.47736,
    "parking": "green",
-   "parkingNote": "Arena lot"
+   "parkingNote": "Arena lot",
+   "cityId": 3488
   }
  ]
 }

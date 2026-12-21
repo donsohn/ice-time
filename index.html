@@ -62,10 +62,19 @@
   .when { text-align:right; padding-top:15px; position:relative; }
   .when b { display:block; font-size:19px; font-weight:750; letter-spacing:-.02em; line-height:1; }
   .when small { font-size:11px; font-weight:700; color:var(--mute); letter-spacing:.05em; }
-  .card { display:block; text-decoration:none; color:inherit; background:var(--card); border-radius:16px;
+  .card { display:block; color:inherit; background:var(--card); border-radius:16px;
           padding:13px 15px; margin:6px 0; border:1px solid var(--line);
           box-shadow:0 1px 2px rgba(13,27,42,.04), 0 4px 14px rgba(13,27,42,.05); position:relative; }
-  .card:active { transform:scale(.985); }
+  .card.closed { opacity:.72; }
+  .alert { margin-top:9px; border-radius:10px; padding:8px 10px; font-size:13.5px; line-height:1.35; }
+  .alert b { display:block; font-size:12px; letter-spacing:.04em; text-transform:uppercase; margin-bottom:1px; }
+  .alert.closed { background:#fde8e8; color:#9b1c1c; }
+  .alert.notice { background:var(--amberBg); color:var(--amber); }
+  @media (prefers-color-scheme: dark) { .alert.closed { background:#3b1414; color:#fca5a5; } }
+  .actions { display:flex; gap:8px; margin-top:11px; }
+  .actions a { flex:1; text-align:center; text-decoration:none; font-size:14px; font-weight:600; color:var(--accent);
+               background:var(--ice); border-radius:10px; padding:8px 0; }
+  .actions a:active { opacity:.7; }
   .card.live { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent), 0 4px 14px rgba(47,128,237,.15); }
   .row1 { display:flex; justify-content:space-between; gap:10px; align-items:baseline; }
   .rink { font-size:17px; font-weight:700; letter-spacing:-.01em; }
@@ -96,7 +105,7 @@
 </header>
 <div class="summary" id="summary"></div>
 <main class="tl" id="list"></main>
-<footer>Tap a session for directions · drive times are estimates<br>Outdoor rinks can close for weather — check before you go<br><span id="updated"></span> · v3.1</footer>
+<footer>Drive times are estimates<br>Outdoor rinks can close for weather — check before you go<br><span id="updated"></span> · v3.2</footer>
 
 <script>
 const KIDS = [5, 8], ADULT = 40;
@@ -114,6 +123,15 @@ const CHIPS = [
   { id: "me",     label: "Adult sessions" },
   { id: "all",    label: "More rinks" },
 ];
+const CITY_PAGE = "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=";
+function alertBox(a) {
+  const head = a.status === "closed" ? "Rink closed" : "City notice";
+  const bits = [a.reason, a.comment].filter(Boolean)
+    .filter((t, i, arr) => i === 0 || norm(t) !== norm(arr[0])); // skip comment if it just repeats the reason
+  const when = a.posted ? new Date(a.posted.replace(" ", "T")).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "";
+  return `<div class="alert ${a.status === "closed" ? "closed" : "notice"}"><b>${head}${when ? " · since " + when : ""}</b>${esc(bits.join(" — ") || "See the City’s page")}</div>`;
+}
+const norm = (t) => String(t).toLowerCase().replace(/[^a-z]/g, "");
 const PARK = { green: ["g", "Easy parking"], yellow: ["y", "Some parking"], red: ["r", "Tough parking"] };
 
 const prefs = Object.assign({ shinny: true, stick: true, skate: false, me: false, all: false },
@@ -176,9 +194,10 @@ function render() {
   controls();
   const list = document.getElementById("list");
   if (!DATA) { list.innerHTML = `<div class="empty">Loading…</div>`; return; }
-  const now = new Date(), { home, rinks, sessions, generatedAt } = DATA;
-  document.getElementById("updated").textContent = generatedAt ? "Schedule updated " +
-    new Date(generatedAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
+  const now = new Date(), { home, rinks, sessions, generatedAt, alerts, alertsAt } = DATA;
+  const stamp = (t) => new Date(t).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  document.getElementById("updated").textContent = [generatedAt && "Schedule updated " + stamp(generatedAt),
+    alertsAt && "rink alerts checked " + stamp(alertsAt)].filter(Boolean).join(" · ");
   const rinkById = Object.fromEntries(rinks.map((r) => [r.id, { ...r, drive: driveMin(home, r) }]));
   const [from, to] = windowFor(now);
   const has = (id) => sessions.some((s) => s.activity === id);
@@ -193,7 +212,8 @@ function render() {
     if (!r.watch && !prefs.all) continue;
     const k5 = fit(s, KIDS[0]), k8 = fit(s, KIDS[1]);
     if (k5 === "no" && k8 === "no" && !(prefs.me && inRange(s, ADULT))) continue;
-    rows.push({ s, r, start, end, k5, k8, live: start <= now });
+    const al = alerts[r.id] || [];
+    rows.push({ s, r, start, end, k5, k8, live: start <= now, al, closed: al.some((a) => a.status === "closed") });
   }
   rows.sort((a, b) => (a.start - b.start) || (a.r.drive - b.r.drive));
 
@@ -210,7 +230,7 @@ function render() {
   list.innerHTML = rows.map((x) => {
     const key = +x.start, showTime = key !== lastKey; lastKey = key;
     const pills = [];
-    if (x.live) pills.push(`<span class="pill now">On now · until ${fullTime(x.end)}</span>`);
+    if (x.live && !x.closed) pills.push(`<span class="pill now">On now · until ${fullTime(x.end)}</span>`);
     if (x.k5 === "squeeze") pills.push(`<span class="pill warn">5yo might squeeze in</span>`);
     if (x.k8 === "squeeze") pills.push(`<span class="pill warn">8yo might squeeze in</span>`);
     if (x.k5 === "no" && x.k8 !== "no") pills.push(`<span class="pill warn">Too young for 5yo</span>`);
@@ -218,12 +238,17 @@ function render() {
       x.r.type === "indoor" ? "Indoor" : "Outdoor", `<i class="${PARK[x.r.parking][0]}"></i>${PARK[x.r.parking][1]}`].filter(Boolean).join(" · ");
     return `<div class="item">
       <div class="when">${showTime ? `<b>${clock(x.start)}</b><small>${ampm(x.start)}</small>` : ""}</div>
-      <a class="card${x.live ? " live" : ""}" href="https://maps.apple.com/?daddr=${x.r.lat},${x.r.lon}&dirflg=d">
+      <div class="card${x.live && !x.closed ? " live" : ""}${x.closed ? " closed" : ""}">
         <div class="row1"><span class="rink">${esc(x.r.name)}</span><span class="drive">${x.r.drive} min</span></div>
         <div class="what">${esc(nice(x.s.title))}</div>
         <div class="info">${info}</div>
         <div class="meta">${pills.join("")}</div>
-      </a></div>`;
+        ${x.al.map(alertBox).join("")}
+        <div class="actions">
+          <a href="https://maps.apple.com/?daddr=${x.r.lat},${x.r.lon}&dirflg=d">Directions</a>
+          <a href="${CITY_PAGE}${x.r.cityId}" target="_blank" rel="noopener">Rink schedule ↗</a>
+        </div>
+      </div></div>`;
   }).join("");
 }
 
@@ -239,8 +264,10 @@ document.addEventListener("click", (e) => {
 });
 
 const fresh = { cache: "no-cache" };
-Promise.all([fetch("data/rinks.json", fresh).then((r) => r.json()), fetch("data/sessions.json", fresh).then((r) => r.json())])
-  .then(([rk, ss]) => { DATA = { home: rk.home, rinks: rk.rinks, sessions: ss.sessions, generatedAt: ss.generatedAt }; render(); })
+Promise.all([fetch("data/rinks.json", fresh).then((r) => r.json()), fetch("data/sessions.json", fresh).then((r) => r.json()),
+             fetch("data/alerts.json", fresh).then((r) => r.json()).catch(() => ({ alerts: {} }))])
+  .then(([rk, ss, al]) => { DATA = { home: rk.home, rinks: rk.rinks, sessions: ss.sessions, generatedAt: ss.generatedAt,
+                                     alerts: al.alerts || {}, alertsAt: al.generatedAt }; render(); })
   .catch(() => { document.getElementById("list").innerHTML = `<div class="empty"><b>Couldn’t load the schedule</b>Check your connection and reopen.</div>`; });
 render();
 setInterval(render, 60e3);

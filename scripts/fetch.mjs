@@ -122,4 +122,35 @@ async function main() {
   console.log(`Wrote ${sessions.length} sessions. Rinks with no City match: ${missing.join(", ") || "none"}`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error(e); process.exit(1); });
+// Rink alerts (closures, ice conditions, maintenance) from the City's live feed.
+// Matched to our rinks by every City location id we know for them (data/sessions.json cityLocations + cityId).
+const ALERTS_URL = "https://www.toronto.ca/data/parks/live/skate_allupdates.json";
+const STATUS = { 0: "closed", 1: "open", 2: "notice" };
+async function alerts() {
+  const { rinks } = JSON.parse(await readFile(new URL("../data/rinks.json", import.meta.url)));
+  let cityLocs = {};
+  try { cityLocs = JSON.parse(await readFile(new URL("../data/sessions.json", import.meta.url))).cityLocations || {}; } catch {}
+  const feed = await getJson(ALERTS_URL);
+  const out = {};
+  for (const r of rinks) {
+    const ids = new Set([String(r.cityId), ...(cityLocs[r.id] || []).map((l) => String(l.id))]);
+    const list = [...ids].flatMap((id) => feed.locations?.[`id_${id}`] || [])
+      .filter((a) => a && a.Category === "Skate")
+      .map((a) => ({
+        status: STATUS[a.Status] ?? "notice",
+        reason: a.Reason || null,
+        comment: (a.Comments || "").trim() || null,
+        asset: a.AssetName || null,
+        posted: a.PostedDate || null,
+      }));
+    if (list.length) out[r.id] = list;
+  }
+  await writeFile(new URL("../data/alerts.json", import.meta.url),
+    JSON.stringify({ generatedAt: new Date().toISOString(), source: ALERTS_URL, alerts: out }, null, 1));
+  console.log(`Alerts: ${Object.keys(out).length} rinks with notices (${Object.keys(out).join(", ") || "none"})`);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const run = process.argv.includes("--alerts") ? alerts() : main().then(alerts);
+  run.catch((e) => { console.error(e); process.exit(1); });
+}

@@ -1,0 +1,24 @@
+{
+ "generatedAt": "2026-12-21T11:29:18.562Z",
+ "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
+ "alerts": {
+  "campbell": [
+   {
+    "status": "closed",
+    "reason": "Maintenance/Repairs",
+    "comment": "Maintenance/ Repairs",
+    "asset": "Campbell Avenue Playground - Outdoor Artificial Ice Rink",
+    "posted": "2026-11-28 08:41:04"
+   }
+  ],
+  "central-arena": [
+   {
+    "status": "notice",
+    "reason": null,
+    "comment": "Please be advised that the lobby and change room area may be cooler then it should as we navigate repairs that are underway, We hope for a quick resolution and are working on options. Thank you",
+    "asset": "Central Arena - Indoor Ice Rink",
+    "posted": "2026-11-16 11:18:36"
+   }
+  ]
+ }
+}
