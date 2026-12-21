@@ -32,7 +32,29 @@
            padding:calc(env(safe-area-inset-top) + 14px) 0 14px; box-shadow:0 6px 24px rgba(11,31,58,.18); }
   .brand { display:flex; justify-content:space-between; align-items:baseline; padding:0 20px; }
   .brand h1 { margin:0; font-size:24px; font-weight:800; letter-spacing:-.02em; }
-  .brand span { font-size:13px; opacity:.7; }
+  .brand h1 span { font-size:13px; }
+  .where { border:0; background:rgba(255,255,255,.1); color:#fff; border-radius:999px; padding:5px 11px;
+           font-size:13px; font-weight:600; max-width:58%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .where.away { background:#fff; color:var(--navy); }
+
+  /* Location sheet */
+  .sheet-bg { position:fixed; inset:0; z-index:20; background:rgba(5,12,24,.45); display:none; }
+  .sheet-bg.open { display:block; }
+  .sheet { position:absolute; left:0; right:0; bottom:0; background:var(--card); color:var(--ink);
+           border-radius:20px 20px 0 0; padding:10px 18px calc(env(safe-area-inset-bottom) + 20px);
+           box-shadow:0 -10px 40px rgba(0,0,0,.25); max-height:85vh; overflow:auto; }
+  .grab { width:38px; height:5px; border-radius:3px; background:var(--line); margin:0 auto 12px; }
+  .sheet h2 { margin:0 0 4px; font-size:20px; }
+  .sheet p { margin:0 0 12px; font-size:14px; color:var(--mute); }
+  .search { display:flex; gap:8px; }
+  .search input { flex:1; min-width:0; font:inherit; font-size:16px; color:var(--ink); background:var(--bg);
+                  border:1px solid var(--line); border-radius:12px; padding:11px 12px; }
+  .search button, .opt { border:0; border-radius:12px; font-weight:600; }
+  .search button { background:var(--navy); color:#fff; padding:0 16px; }
+  .opt { display:block; width:100%; text-align:left; background:var(--bg); color:var(--ink); padding:12px 14px; margin-top:8px; font-size:15px; }
+  .opt small { display:block; color:var(--mute); font-weight:400; font-size:13px; margin-top:1px; }
+  .msg { font-size:14px; color:var(--sub); margin-top:10px; min-height:1px; }
+  .msg.err { color:var(--red); }
   .scroll { display:flex; gap:8px; overflow-x:auto; padding:0 20px; scrollbar-width:none; }
   .scroll::-webkit-scrollbar { display:none; }
   .days { margin-top:14px; }
@@ -98,14 +120,25 @@
 </head>
 <body>
 <header>
-  <div class="brand"><h1>Rink Rat <span style="opacity:.55;font-weight:700">TO</span></h1><span>near Runnymede &amp; Bloor</span></div>
+  <div class="brand"><h1>Rink Rat <span style="opacity:.55;font-weight:700">TO</span></h1><button class="where" id="where">📍 near Runnymede &amp; Bloor</button></div>
   <div class="scroll days" id="days"></div>
   <div class="seg" id="seg"></div>
   <div class="scroll chips" id="chips"></div>
 </header>
 <div class="summary" id="summary"></div>
 <main class="tl" id="list"></main>
-<footer>Drive times are estimates<br>Outdoor rinks can close for weather — check before you go<br><span id="updated"></span> · v3.2</footer>
+<div class="sheet-bg" id="sheetBg"><div class="sheet" role="dialog" aria-label="Choose starting point">
+  <div class="grab"></div>
+  <h2>Starting from</h2>
+  <p>Drive times and order use this spot.</p>
+  <form class="search" id="searchForm"><input id="q" type="search" enterkeyhint="search" autocomplete="off"
+    placeholder="Address or intersection, e.g. Jane & Annette"><button>Go</button></form>
+  <div class="msg" id="msg"></div>
+  <div id="results"></div>
+  <button class="opt" id="useGps">📡 Use my current location</button>
+  <button class="opt" id="useHome">🏠 Home<small>near Runnymede &amp; Bloor</small></button>
+</div></div>
+<footer>Drive times are estimates<br>Outdoor rinks can close for weather — check before you go<br><span id="updated"></span> · v3.4<br>Address search © OpenStreetMap contributors</footer>
 
 <script>
 const KIDS = [5, 8], ADULT = 40;
@@ -137,6 +170,7 @@ const PARK = { green: ["g", "Easy parking"], yellow: ["y", "Some parking"], red:
 const prefs = Object.assign({ shinny: true, stick: true, skate: false, me: false, all: false },
   JSON.parse(localStorage.getItem("ice-prefs3") || "{}"));
 const view = { day: 0, period: "now" };
+let origin = JSON.parse(localStorage.getItem("ice-origin") || "null"); // null = home
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
 const dayDate = (n) => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + n); return d; };
@@ -198,7 +232,10 @@ function render() {
   const stamp = (t) => new Date(t).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
   document.getElementById("updated").textContent = [generatedAt && "Schedule updated " + stamp(generatedAt),
     alertsAt && "rink alerts checked " + stamp(alertsAt)].filter(Boolean).join(" · ");
-  const rinkById = Object.fromEntries(rinks.map((r) => [r.id, { ...r, drive: driveMin(home, r) }]));
+  const o = origin || home;
+  const w = document.getElementById("where");
+  w.textContent = "📍 " + (origin ? origin.label : "near Runnymede & Bloor"); w.classList.toggle("away", !!origin);
+  const rinkById = Object.fromEntries(rinks.map((r) => [r.id, { ...r, drive: driveMin(o, r) }]));
   const [from, to] = windowFor(now);
   const has = (id) => sessions.some((s) => s.activity === id);
 
@@ -271,6 +308,91 @@ Promise.all([fetch("data/rinks.json", fresh).then((r) => r.json()), fetch("data/
   .catch(() => { document.getElementById("list").innerHTML = `<div class="empty"><b>Couldn’t load the schedule</b>Check your connection and reopen.</div>`; });
 render();
 setInterval(render, 60e3);
+
+/* ---------- Starting point: address, intersection, GPS, or home ---------- */
+function setOrigin(o) { origin = o; localStorage.setItem("ice-origin", JSON.stringify(o)); closeSheet(); render(); }
+const sheetBg = document.getElementById("sheetBg"), msg = document.getElementById("msg"), results = document.getElementById("results");
+const say = (t, err) => { msg.textContent = t; msg.className = "msg" + (err ? " err" : ""); };
+function openSheet() { sheetBg.classList.add("open"); say(""); results.innerHTML = ""; setTimeout(() => document.getElementById("q").focus(), 50); }
+function closeSheet() { sheetBg.classList.remove("open"); document.getElementById("q").blur(); }
+document.getElementById("where").addEventListener("click", (e) => { e.stopPropagation(); openSheet(); });
+sheetBg.addEventListener("click", (e) => { if (e.target === sheetBg) closeSheet(); });
+document.getElementById("useHome").addEventListener("click", () => setOrigin(null));
+document.getElementById("useGps").addEventListener("click", () => {
+  if (!navigator.geolocation) return say("Location isn’t available on this device.", true);
+  say("Finding you…");
+  navigator.geolocation.getCurrentPosition(
+    (p) => setOrigin({ label: "my location", lat: p.coords.latitude, lon: p.coords.longitude }),
+    () => say("Couldn’t get your location. Check Settings → Privacy → Location Services → Safari.", true),
+    { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
+});
+
+const NOMINATIM = "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=ca" +
+  "&viewbox=-79.70,43.90,-79.05,43.55&bounded=1&accept-language=en";
+async function nominatim(q, extra = "") {
+  const r = await fetch(`${NOMINATIM}&q=${encodeURIComponent(q)}${extra}`);
+  if (!r.ok) throw new Error("search " + r.status);
+  return r.json();
+}
+const shortName = (d) => d.display_name.split(",").slice(0, 2).join(",").trim();
+
+// Intersections: City of Toronto intersection file (data/intersections.json), loaded on first use.
+// Each entry: ["Parkside Dr/Keele St/Bloor St W", lat, lon]
+let IX = null;
+const loadIX = async () => IX ??= await (await fetch("data/intersections.json")).json();
+const TYPES = new Set("st street ave avenue rd road blvd boulevard dr drive cres crescent crt ct court pl place way ln lane pkwy parkway terr ter terrace gate gt circ circle sq square line trl trail hwy highway gdns gardens grv grove park pk mews row walk".split(" "));
+const DIRS = new Set("w west e east n north s south".split(" "));
+function base(name) {
+  const t = name.toLowerCase().replace(/[.'’]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
+  while (t.length > 1 && (DIRS.has(t[t.length - 1]) || TYPES.has(t[t.length - 1]))) t.pop();
+  return t.join(" ");
+}
+const score = (street, q) => { const b = base(street); return b === q ? 2 : b.startsWith(q) && q.length >= 3 ? 1 : 0; };
+async function intersection(a, b) {
+  const ix = await loadIX(), qa = base(a), qb = base(b), hits = [];
+  for (const [desc, lat, lon] of ix) {
+    const streets = desc.split("/");
+    let sa = 0, sb = 0, na = "", nb = "";
+    for (const st of streets) {
+      const x = score(st, qa), y = score(st, qb);
+      if (x > sa && st !== nb) { sa = x; na = st; }
+      if (y > sb && st !== na) { sb = y; nb = st; }
+    }
+    if (sa && sb && na !== nb) hits.push({ s: sa + sb, label: `${na} & ${nb}`, lat, lon });
+  }
+  if (!hits.length) return [];
+  const top = Math.max(...hits.map((h) => h.s));
+  // keep best-scoring matches, one per distinct spot (streets that cross twice, e.g. crescents)
+  const out = [];
+  for (const h of hits.filter((h) => h.s === top))
+    if (!out.some((o) => Math.hypot((o.lat - h.lat) * 111, (o.lon - h.lon) * 80) < 0.4)) out.push(h);
+  return out.slice(0, 6);
+}
+
+document.getElementById("searchForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const q = document.getElementById("q").value.trim();
+  if (!q) return;
+  results.innerHTML = ""; say("Searching…");
+  try {
+    const parts = q.split(/\s+(?:&|and|at|@|\/)\s+|\s*&\s*|\s*\/\s*/i).filter(Boolean);
+    if (parts.length === 2) {
+      const hits = await intersection(parts[0], parts[1]);
+      if (hits.length === 1) return setOrigin({ label: hits[0].label, lat: hits[0].lat, lon: hits[0].lon });
+      if (!hits.length) return say("Couldn’t find where those streets meet. Check the spelling, e.g. “Keele & Bloor”.", true);
+      say("Those streets meet in more than one place. Pick one:");
+      results.innerHTML = hits.map((h, i) => `<button class="opt" data-i="${i}">${esc(h.label)}<small>${(Math.hypot((h.lat - DATA.home.lat) * 111, (h.lon - DATA.home.lon) * 80)).toFixed(1)} km from home</small></button>`).join("");
+      results.onclick = (ev) => { const b = ev.target.closest("[data-i]"); if (b) { const h = hits[+b.dataset.i]; setOrigin({ label: h.label, lat: h.lat, lon: h.lon }); } };
+      return;
+    }
+    const found = await nominatim(`${q}, Toronto`, "&limit=5");
+    if (!found.length) return say("No match in Toronto. Try adding the street type (St, Ave, Rd).", true);
+    if (found.length === 1) return setOrigin({ label: shortName(found[0]), lat: +found[0].lat, lon: +found[0].lon });
+    say("Pick one:");
+    results.innerHTML = found.map((d, i) => `<button class="opt" data-i="${i}">${esc(shortName(d))}<small>${esc(d.display_name.split(",").slice(2, 4).join(",").trim())}</small></button>`).join("");
+    results.onclick = (ev) => { const b = ev.target.closest("[data-i]"); if (b) { const d = found[+b.dataset.i]; setOrigin({ label: shortName(d), lat: +d.lat, lon: +d.lon }); } };
+  } catch { say("Search isn’t reachable right now. Check your connection.", true); }
+});
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 </body>

@@ -9,6 +9,10 @@ Open it in Safari → Share → **Add to Home Screen**.
   `parking` is `green` / `yellow` / `red`; `watch: false` rinks only show with "Other rinks" on.
 - **Ages:** sessions show if a kid fits, or is up to 2 years under the minimum ("might squeeze in").
 - **Drive times** are estimates from straight-line distance, not live traffic.
+- **Starting point:** tap the 📍 button. Intersections ("Keele & Bloor") use the City's Intersection File, trimmed into
+  `data/intersections.json` by `scripts/build-intersections.mjs` (rerun occasionally). Addresses use OpenStreetMap Nominatim.
+  "Use my current location" uses the phone's GPS. The choice is remembered on the phone until changed.
+- **Rink alerts:** `data/alerts.json`, from the City's live rink-status feed, refreshed hourly 7am–10pm.
 - **Stick & puck:** no City rink near home runs it; the filter appears automatically if any shows up in the data.
 
 Run locally: `NODE_USE_ENV_PROXY=1 node scripts/fetch.mjs` (proxy flag only needed behind a proxy), then serve the folder with any static server.
