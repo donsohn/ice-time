@@ -1,4 +1,4 @@
-# Ice Time
+# Rink Rat TO
 
 Phone-friendly finder for drop-in shinny and skating near Runnymede and Bloor, Toronto.
 Open it in Safari → Share → **Add to Home Screen**.
