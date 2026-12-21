@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:55:03.858Z",
+ "generatedAt": "2026-12-21T21:17:00.176Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -9,6 +9,15 @@
     "comment": "Maintenance/ Repairs",
     "asset": "Campbell Avenue Playground - Outdoor Artificial Ice Rink",
     "posted": "2026-11-28 08:41:04"
+   }
+  ],
+  "prince-of-wales": [
+   {
+    "status": "notice",
+    "reason": "Ice Conditions",
+    "comment": "Ice not safe for skating.",
+    "asset": "Prince Of Wales Rink - Outdoor Artificial Ice Rink",
+    "posted": "2026-12-21 15:13:21"
    }
   ],
   "central-arena": [
