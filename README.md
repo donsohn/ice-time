@@ -12,6 +12,9 @@ Open it in Safari → Share → **Add to Home Screen**.
 - **Starting point:** tap the 📍 button. Intersections ("Keele & Bloor") use the City's Intersection File, trimmed into
   `data/intersections.json` by `scripts/build-intersections.mjs` (rerun occasionally). Addresses use OpenStreetMap Nominatim.
   "Use my current location" uses the phone's GPS. The choice is remembered on the phone until changed.
+- **Voice:** tap the puck and talk ("shinny tomorrow morning", "what's on near Keele and Bloor this weekend").
+  Uses the phone's built-in speech recognition and voice (free, no account). If the phone won't listen inside the
+  home-screen app, a box appears where you can type or use the keyboard's 🎤 dictation; answers are still read aloud.
 - **Rink alerts:** `data/alerts.json`, from the City's live rink-status feed, refreshed hourly 7am–10pm.
 - **Stick & puck:** no City rink near home runs it; the filter appears automatically if any shows up in the data.
 
