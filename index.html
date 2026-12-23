@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Rink Rat TO</title>
+<title>Wobbly Blades</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Rink Rat TO">
+<meta name="apple-mobile-web-app-title" content="Wobbly Blades">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
@@ -38,8 +38,12 @@
   .brand { display:flex; justify-content:space-between; align-items:center; padding:0 16px; gap:10px; }
   .logo { margin:0; font-size:34px; line-height:1; color:var(--ink); display:flex; align-items:center; gap:5px; white-space:nowrap; flex:none; }
   .logo em { font-style:normal; color:var(--red); }
-  .logo span { font-size:26px; }
+  .logo span { font-size:26px; display:inline-block; transform-origin:50% 90%; animation:wobble 2.6s ease-in-out infinite; }
   .logo em { margin-left:4px; }
+  @keyframes wobble { 0%,100% { transform:rotate(0) } 10% { transform:rotate(-14deg) } 20% { transform:rotate(11deg) }
+                      30% { transform:rotate(-7deg) } 40% { transform:rotate(4deg) } 50% { transform:rotate(0) } }
+  @media (prefers-reduced-motion: reduce) { .logo span { animation:none; } }
+  @media (max-width: 380px) { .logo { font-size:27px; } .logo span { font-size:21px; } .where { font-size:12px; padding:4px 8px; } }
   .where { border:2px solid var(--ink); background:var(--board); border-radius:10px; padding:5px 10px;
            font-size:13px; font-weight:700; min-width:0; flex:0 1 auto; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .where.away { background:var(--blue); border-color:var(--blue); color:#fff; }
@@ -149,7 +153,7 @@
 <body>
 <header>
   <div class="brand">
-    <h1 class="logo board"><span>🐀</span>RINK RAT <em>TO</em></h1>
+    <h1 class="logo board"><span>⛸️</span>WOBBLY <em>BLADES</em></h1>
     <button class="where" id="where">📍 Runnymede &amp; Bloor</button>
   </div>
   <div class="scroll days" id="days"></div>
@@ -158,7 +162,7 @@
 </header>
 <div class="summary board" id="summary"></div>
 <main class="tl" id="list"></main>
-<footer><span id="updated"></span><br>Drive times are estimates · indoor arenas are mostly public skate · outdoor rinks close for weather, so check before you go<br>Schedules &amp; alerts: City of Toronto Open Data · address search © OpenStreetMap · v4.1</footer>
+<footer><span id="updated"></span><br>Drive times are estimates · indoor arenas are mostly public skate · outdoor rinks close for weather, so check before you go<br>Schedules &amp; alerts: City of Toronto Open Data · address search © OpenStreetMap · v4.2</footer>
 
 <div class="bubble" id="bubble"></div>
 <button class="puck" id="puck" aria-label="Ask out loud">

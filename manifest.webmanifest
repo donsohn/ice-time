@@ -1,4 +1,4 @@
-{ "name": "Rink Rat TO", "short_name": "Rink Rat TO", "start_url": "./", "display": "standalone",
+{ "name": "Wobbly Blades", "short_name": "Wobbly Blades", "start_url": "./", "display": "standalone",
   "background_color": "#eef4f8", "theme_color": "#ffffff",
   "icons": [ { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
              { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" } ] }
