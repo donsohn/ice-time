@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:57:29.365Z",
+ "generatedAt": "2026-12-23T05:59:01.987Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -27,6 +27,15 @@
     "comment": "Please be advised that the lobby and change room area may be cooler then it should as we navigate repairs that are underway, We hope for a quick resolution and are working on options. Thank you",
     "asset": "Central Arena - Indoor Ice Rink",
     "posted": "2026-11-16 11:18:36"
+   }
+  ],
+  "weston-lions-arena": [
+   {
+    "status": "closed",
+    "reason": "Planned Closure",
+    "comment": null,
+    "asset": "Weston Lions Recreation Arena - Indoor Ice Rink",
+    "posted": "2026-07-28 16:03:41"
    }
   ]
  }

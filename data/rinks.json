@@ -323,12 +323,138 @@
     "George Bell Arena"
    ],
    "type": "indoor",
-   "watch": false,
+   "watch": true,
    "lat": 43.66844,
    "lon": -79.47736,
    "parking": "green",
    "parkingNote": "Arena lot",
    "cityId": 3488
+  },
+  {
+   "id": "mccormick-arena",
+   "name": "McCormick Arena",
+   "match": [
+    "McCormick Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.64724,
+   "lon": -79.43394,
+   "parking": "yellow",
+   "parkingNote": "Small lot; street parking around Brock Ave",
+   "cityId": 3490
+  },
+  {
+   "id": "william-h-bolton-arena",
+   "name": "William H. Bolton Arena",
+   "match": [
+    "William H. Bolton Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.6712,
+   "lon": -79.41521,
+   "parking": "green",
+   "parkingNote": "Arena lot",
+   "cityId": 3495
+  },
+  {
+   "id": "phil-white-arena",
+   "name": "Phil White Arena",
+   "match": [
+    "Phil White Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.69128,
+   "lon": -79.43155,
+   "parking": "yellow",
+   "parkingNote": "Small lot off Arlington Ave + side streets",
+   "cityId": 477
+  },
+  {
+   "id": "amesbury-sports-complex",
+   "name": "Amesbury Sports Complex",
+   "match": [
+    "Amesbury Sports Complex"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.70603,
+   "lon": -79.48678,
+   "parking": "green",
+   "parkingNote": "Arena lot",
+   "cityId": 480
+  },
+  {
+   "id": "weston-lions-arena",
+   "name": "Weston Lions Arena",
+   "match": [
+    "Weston Lions Recreation Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.69856,
+   "lon": -79.5181,
+   "parking": "green",
+   "parkingNote": "Arena lot",
+   "cityId": 2007
+  },
+  {
+   "id": "ford-performance-centre",
+   "name": "Ford Performance Centre",
+   "match": [
+    "Ford Performance Centre"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.60296,
+   "lon": -79.51991,
+   "parking": "green",
+   "parkingNote": "Large lot",
+   "cityId": 3782
+  },
+  {
+   "id": "larry-grossman-forest-hill-arena",
+   "name": "Larry Grossman Forest Hill Arena",
+   "match": [
+    "Larry Grossman Forest Hill Memorial Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.70425,
+   "lon": -79.42019,
+   "parking": "yellow",
+   "parkingNote": "Lot fills up; side streets",
+   "cityId": 3489
+  },
+  {
+   "id": "downsview-arena",
+   "name": "Downsview Arena",
+   "match": [
+    "Downsview Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.71903,
+   "lon": -79.51261,
+   "parking": "green",
+   "parkingNote": "Arena lot",
+   "cityId": 568
+  },
+  {
+   "id": "long-branch-arena",
+   "name": "Long Branch Arena",
+   "match": [
+    "Long Branch Arena"
+   ],
+   "type": "indoor",
+   "watch": true,
+   "lat": 43.59194,
+   "lon": -79.52729,
+   "parking": "green",
+   "parkingNote": "Arena lot",
+   "cityId": 803
   }
  ]
 }

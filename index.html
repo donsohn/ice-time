@@ -64,6 +64,8 @@
   .chips { margin-top:10px; }
   .chip { flex:none; border:2px solid var(--line); background:var(--board); border-radius:999px; padding:4px 12px; font-size:13.5px; font-weight:700; color:var(--sub); }
   .chip.on { background:var(--blue); border-color:var(--blue); color:#fff; }
+  .chip.place.on { background:var(--ink); border-color:var(--ink); color:var(--board); }
+  .chip-gap { flex:none; width:2px; margin:4px 2px; border-radius:1px; background:var(--line); }
 
   /* List */
   .summary { padding:16px 18px 4px; font-size:22px; color:var(--ink); }
@@ -156,7 +158,7 @@
 </header>
 <div class="summary board" id="summary"></div>
 <main class="tl" id="list"></main>
-<footer><span id="updated"></span><br>Drive times are estimates · outdoor rinks close for weather, so check before you go<br>Schedules &amp; alerts: City of Toronto Open Data · address search © OpenStreetMap · v4</footer>
+<footer><span id="updated"></span><br>Drive times are estimates · indoor arenas are mostly public skate · outdoor rinks close for weather, so check before you go<br>Schedules &amp; alerts: City of Toronto Open Data · address search © OpenStreetMap · v4.1</footer>
 
 <div class="bubble" id="bubble"></div>
 <button class="puck" id="puck" aria-label="Ask out loud">
@@ -185,6 +187,8 @@ const PERIODS = [
   { id: "any", tag: "OT",   label: "All day",   from: 0,  to: 24 },
 ];
 const CHIPS = [
+  { id: "outdoor", label: "🌲 Outdoor" },
+  { id: "indoor",  label: "🏟️ Indoor" },
   { id: "shinny", label: "🏒 Shinny" },
   { id: "stick",  label: "🥅 Stick & puck" },
   { id: "skate",  label: "⛸️ Public skate" },
@@ -195,7 +199,7 @@ const CITY_PAGE = "https://www.toronto.ca/explore-enjoy/parks-recreation/places-
 const PARK = { green: ["g", "Easy parking"], yellow: ["y", "Some parking"], red: ["r", "Tough parking"] };
 const HOME_LABEL = "Runnymede & Bloor";
 
-const prefs = Object.assign({ shinny: true, stick: true, skate: false, me: false, all: false },
+const prefs = Object.assign({ outdoor: true, indoor: true, shinny: true, stick: true, skate: false, me: false, all: false },
   JSON.parse(localStorage.getItem("ice-prefs3") || "{}"));
 const view = { day: 0, period: "now" };
 let origin = JSON.parse(localStorage.getItem("ice-origin") || "null"); // null = home
@@ -254,6 +258,7 @@ function getRows() {
     if (start >= to || end <= from || end <= now) continue;
     if (!prefs[s.activity] && has(s.activity)) continue;
     if (!r.watch && !prefs.all) continue;
+    if (!prefs[r.type === "indoor" ? "indoor" : "outdoor"]) continue;
     const k5 = fit(s, KIDS[0]), k8 = fit(s, KIDS[1]);
     if (k5 === "no" && k8 === "no" && !(prefs.me && inRange(s, ADULT))) continue;
     const al = alerts[r.id] || [];
@@ -271,7 +276,8 @@ function controls() {
     `<button class="${view.period === p.id ? "on" : ""}" data-period="${p.id}"><i>${p.tag}</i><span>${p.label}</span></button>`).join("");
   const has = (id) => !DATA || !["shinny","stick","skate"].includes(id) || DATA.sessions.some((s) => s.activity === id);
   $("chips").innerHTML = CHIPS.filter((c) => has(c.id)).map((c) =>
-    `<button class="chip${prefs[c.id] ? " on" : ""}" data-chip="${c.id}">${c.label}</button>`).join("");
+    `<button class="chip${c.id === "indoor" || c.id === "outdoor" ? " place" : ""}${prefs[c.id] ? " on" : ""}" data-chip="${c.id}">${c.label}</button>` +
+    (c.id === "indoor" ? `<span class="chip-gap"></span>` : "")).join("");
   const w = $("where");
   w.textContent = "📍 " + (origin ? origin.label : HOME_LABEL); w.classList.toggle("away", !!origin);
 }
@@ -333,7 +339,12 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("button[data-day],button[data-period],button[data-chip]"); if (!b) return;
   if (b.dataset.day) { view.day = +b.dataset.day; if (view.day > 0 && view.period === "now") view.period = "any"; window.scrollTo({ top: 0 }); }
   else if (b.dataset.period) view.period = b.dataset.period;
-  else { prefs[b.dataset.chip] = !prefs[b.dataset.chip]; savePrefs(); }
+  else {
+    const c = b.dataset.chip; prefs[c] = !prefs[c];
+    // Indoor/Outdoor: never both off; turning one off leaves the other on.
+    if ((c === "indoor" || c === "outdoor") && !prefs.indoor && !prefs.outdoor) prefs[c === "indoor" ? "outdoor" : "indoor"] = true;
+    savePrefs();
+  }
   render();
 });
 
@@ -474,6 +485,9 @@ function applyCommand(text) {
   else if (wantsShinny || wantsSkate) { prefs.shinny = wantsShinny; prefs.skate = wantsSkate; }
   if (/ stick (and|n|&) puck /.test(t)) prefs.stick = true;
   if (/ (for me|me too|adult|adults|grown up) /.test(t)) prefs.me = true;
+  const wantsIn = / (indoor|indoors|inside|arena|arenas) /.test(t), wantsOut = / (outdoor|outdoors|outside) /.test(t);
+  if (wantsIn || wantsOut) { prefs.indoor = wantsIn; prefs.outdoor = wantsOut; }
+  else if (/ (anywhere|any rink|all rinks) /.test(t)) prefs.indoor = prefs.outdoor = true;
   savePrefs();
   return out;
 }

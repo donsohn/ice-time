@@ -15,6 +15,7 @@ Open it in Safari → Share → **Add to Home Screen**.
 - **Voice:** tap the puck and talk ("shinny tomorrow morning", "what's on near Keele and Bloor this weekend").
   Uses the phone's built-in speech recognition and voice (free, no account). If the phone won't listen inside the
   home-screen app, a box appears where you can type or use the keyboard's 🎤 dictation; answers are still read aloud.
+- **Indoor / Outdoor:** the first two chips. Indoor = City arenas within ~25 min of home (added from the City facilities list; parking ratings are guesses). Voice understands "indoor", "arena", "outdoor".
 - **Rink alerts:** `data/alerts.json`, from the City's live rink-status feed, refreshed hourly 7am–10pm.
 - **Stick & puck:** no City rink near home runs it; the filter appears automatically if any shows up in the data.
 
