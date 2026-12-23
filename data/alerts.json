@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:31:58.842Z",
+ "generatedAt": "2026-12-23T16:35:59.166Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -9,15 +9,6 @@
     "comment": "Maintenance/ Repairs",
     "asset": "Campbell Avenue Playground - Outdoor Artificial Ice Rink",
     "posted": "2026-11-28 08:41:04"
-   }
-  ],
-  "earlscourt": [
-   {
-    "status": "notice",
-    "reason": "Ice Conditions",
-    "comment": null,
-    "asset": "Giovanni Caboto - Outdoor Artificial Ice Rink",
-    "posted": "2026-12-22 17:41:54"
    }
   ],
   "central-arena": [
