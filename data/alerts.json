@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:28:02.456Z",
+ "generatedAt": "2026-12-24T19:14:07.416Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -20,6 +20,15 @@
     "posted": "2026-12-24 09:38:07"
    }
   ],
+  "west-deane": [
+   {
+    "status": "notice",
+    "reason": "Ice Conditions",
+    "comment": null,
+    "asset": "West Deane Park / Martingrove - Outdoor Artificial Ice Rink",
+    "posted": "2026-12-24 12:37:07"
+   }
+  ],
   "central-arena": [
    {
     "status": "notice",
@@ -36,15 +45,6 @@
     "comment": null,
     "asset": "Trinity Bellwoods Park - Outdoor Artificial Ice Rink",
     "posted": "2026-12-24 09:38:33"
-   }
-  ],
-  "cedarvale": [
-   {
-    "status": "notice",
-    "reason": "Ice Conditions",
-    "comment": null,
-    "asset": "Cedarvale Park - Outdoor Artificial Ice Rink",
-    "posted": "2026-12-24 10:14:40"
    }
   ],
   "weston-lions-arena": [
