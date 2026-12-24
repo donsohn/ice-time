@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:51:33.004Z",
+ "generatedAt": "2026-12-24T06:42:05.107Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -36,6 +36,15 @@
     "comment": "Soft ice surface - Not safe for skating",
     "asset": "Trinity Bellwoods Park - Outdoor Artificial Ice Rink",
     "posted": "2026-12-23 15:17:40"
+   }
+  ],
+  "dennis-flynn": [
+   {
+    "status": "notice",
+    "reason": "Ice Conditions",
+    "comment": "Ice not safe for skating.",
+    "asset": "Dennis Flynn Park / Dennis Flynn Park / West Mall Rink - Outdoor Artificial Ice Rink",
+    "posted": "2026-12-23 20:05:59"
    }
   ],
   "weston-lions-arena": [
