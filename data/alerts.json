@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:59:12.625Z",
+ "generatedAt": "2026-12-25T23:33:16.609Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -9,15 +9,6 @@
     "comment": "Maintenance/ Repairs",
     "asset": "Campbell Avenue Playground - Outdoor Artificial Ice Rink",
     "posted": "2026-11-28 08:41:04"
-   }
-  ],
-  "christie-pits": [
-   {
-    "status": "notice",
-    "reason": "Hockey Pad Closed, Leisure Open",
-    "comment": "Repairs",
-    "asset": "Christie Pits - Outdoor Artificial Ice Rink",
-    "posted": "2026-12-25 13:03:51"
    }
   ],
   "central-arena": [
