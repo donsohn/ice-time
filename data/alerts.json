@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:32:45.956Z",
+ "generatedAt": "2026-12-25T18:59:12.625Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -14,10 +14,10 @@
   "christie-pits": [
    {
     "status": "notice",
-    "reason": "Ice Conditions",
-    "comment": null,
+    "reason": "Hockey Pad Closed, Leisure Open",
+    "comment": "Repairs",
     "asset": "Christie Pits - Outdoor Artificial Ice Rink",
-    "posted": "2026-12-24 09:38:07"
+    "posted": "2026-12-25 13:03:51"
    }
   ],
   "central-arena": [
