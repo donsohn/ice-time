@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:08:16.332Z",
+ "generatedAt": "2026-12-28T19:59:16.034Z",
  "source": "City of Toronto Open Data — drop-in programs",
  "cityLocations": {
   "high-park": [
@@ -238,906 +238,6 @@
   ]
  },
  "sessions": [
-  {
-   "rink": "queensway",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T08:00",
-   "end": "2026-12-27T11:00",
-   "ageMin": 18,
-   "ageMax": null
-  },
-  {
-   "rink": "valleyfield",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Leisure Skate (Unsupervised)",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T10:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T10:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "trinity-bellwoods",
-   "title": "Leisure Skate (Unsupervised)",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T10:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "lambton-kingsway",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Shinny (Women)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T10:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T10:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "christie-pits",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "campbell",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T09:00",
-   "end": "2026-12-27T11:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "buttonwood",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Shinny (Women)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T12:15",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "trinity-bellwoods",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "high-park",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T22:45",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "rennie",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "dennis-flynn",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T11:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T12:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "dennis-flynn",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T10:45",
-   "end": "2026-12-27T11:45",
-   "ageMin": 0,
-   "ageMax": 8
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T11:00",
-   "end": "2026-12-27T13:30",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "campbell",
-   "title": "Shinny: Child",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T11:00",
-   "end": "2026-12-27T13:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "queensway",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T11:30",
-   "end": "2026-12-27T13:00",
-   "ageMin": 0,
-   "ageMax": 8
-  },
-  {
-   "rink": "valleyfield",
-   "title": "Leisure Skate (Unsupervised)",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T20:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "buttonwood",
-   "title": "Leisure Skate (Unsupervised)",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T20:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "trinity-bellwoods",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T14:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "lambton-kingsway",
-   "title": "Leisure Skate (Unsupervised)",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T20:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Shinny: Child",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T13:30",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T16:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "christie-pits",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:00",
-   "end": "2026-12-27T13:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:15",
-   "end": "2026-12-27T15:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "long-branch-arena",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:15",
-   "end": "2026-12-27T13:45",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "west-deane",
-   "title": "Shinny: Child (Girls)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T12:45",
-   "end": "2026-12-27T14:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "high-park",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:00",
-   "end": "2026-12-27T15:15",
-   "ageMin": 6,
-   "ageMax": 8
-  },
-  {
-   "rink": "christie-pits",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:00",
-   "end": "2026-12-27T15:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "campbell",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:00",
-   "end": "2026-12-27T16:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "dennis-flynn",
-   "title": "Shinny with Family",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:15",
-   "end": "2026-12-27T14:15",
-   "ageMin": 6,
-   "ageMax": 11
-  },
-  {
-   "rink": "phil-white-arena",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:15",
-   "end": "2026-12-27T15:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "rennie",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:30",
-   "end": "2026-12-27T16:30",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "queensway",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:30",
-   "end": "2026-12-27T17:30",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:30",
-   "end": "2026-12-27T15:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T13:30",
-   "end": "2026-12-27T16:30",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "westway",
-   "title": "Shinny: Adult (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:00",
-   "end": "2026-12-27T15:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "trinity-bellwoods",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:00",
-   "end": "2026-12-27T16:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "prince-of-wales",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:00",
-   "end": "2026-12-27T17:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "amesbury-sports-complex",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:15",
-   "end": "2026-12-27T15:45",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "central-arena",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:30",
-   "end": "2026-12-27T16:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "dennis-flynn",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:30",
-   "end": "2026-12-27T16:30",
-   "ageMin": 13,
-   "ageMax": 17
-  },
-  {
-   "rink": "west-deane",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:30",
-   "end": "2026-12-27T16:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "downsview-arena",
-   "title": "Leisure Skate: Child with Caregiver",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T14:45",
-   "end": "2026-12-27T15:30",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "westway",
-   "title": "Shinny: Child",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:00",
-   "end": "2026-12-27T16:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:00",
-   "end": "2026-12-27T18:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:00",
-   "end": "2026-12-27T16:30",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "christie-pits",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:00",
-   "end": "2026-12-27T18:00",
-   "ageMin": 6,
-   "ageMax": null
-  },
-  {
-   "rink": "mimico-arena",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:15",
-   "end": "2026-12-27T16:45",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "downsview-arena",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:30",
-   "end": "2026-12-27T17:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "high-park",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:30",
-   "end": "2026-12-27T18:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "humber-valley",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T15:45",
-   "end": "2026-12-27T18:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "westway",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T17:30",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "trinity-bellwoods",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T18:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "west-deane",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T17:15",
-   "ageMin": 13,
-   "ageMax": 17
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Shinny: Child with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T17:30",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "campbell",
-   "title": "Shinny: Early Years with Caregiver",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:00",
-   "end": "2026-12-27T17:30",
-   "ageMin": 0,
-   "ageMax": 5
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:30",
-   "end": "2026-12-27T18:30",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:30",
-   "end": "2026-12-27T20:00",
-   "ageMin": 13,
-   "ageMax": 24
-  },
-  {
-   "rink": "dennis-flynn",
-   "title": "Shinny: Child",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T16:30",
-   "end": "2026-12-27T18:00",
-   "ageMin": 9,
-   "ageMax": 12
-  },
-  {
-   "rink": "west-deane",
-   "title": "Shinny: Child",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T17:15",
-   "end": "2026-12-27T18:30",
-   "ageMin": 9,
-   "ageMax": 13
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T17:30",
-   "end": "2026-12-27T19:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "campbell",
-   "title": "Shinny: Child (Girls)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T17:30",
-   "end": "2026-12-27T19:00",
-   "ageMin": 6,
-   "ageMax": 12
-  },
-  {
-   "rink": "westway",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00",
-   "end": "2026-12-27T19:30",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00",
-   "end": "2026-12-27T20:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "trinity-bellwoods",
-   "title": "Leisure Skate",
-   "activity": "skate",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "queensway",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00",
-   "end": "2026-12-27T19:30",
-   "ageMin": 13,
-   "ageMax": 17
-  },
-  {
-   "rink": "christie-pits",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00",
-   "end": "2026-12-27T20:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:30",
-   "end": "2026-12-27T20:00",
-   "ageMin": 13,
-   "ageMax": 18
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Shinny",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T19:00",
-   "end": "2026-12-27T20:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "campbell",
-   "title": "Shinny: Youth",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T19:00",
-   "end": "2026-12-27T20:30",
-   "ageMin": 13,
-   "ageMax": 24
-  },
-  {
-   "rink": "westway",
-   "title": "Shinny: Adult (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T21:45",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "valleyfield",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "buttonwood",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "wallace-emerson",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "lambton-kingsway",
-   "title": "Shinny (Unsupervised)",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 0,
-   "ageMax": null
-  },
-  {
-   "rink": "cedarvale",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "earlscourt",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 18,
-   "ageMax": null
-  },
-  {
-   "rink": "dufferin-grove",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "christie-pits",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:00",
-   "end": "2026-12-27T22:00",
-   "ageMin": 19,
-   "ageMax": null
-  },
-  {
-   "rink": "campbell",
-   "title": "Shinny: Adult",
-   "activity": "shinny",
-   "date": "2026-12-27",
-   "start": "2026-12-27T20:30",
-   "end": "2026-12-27T22:00",
-   "ageMin": 18,
-   "ageMax": null
-  },
   {
    "rink": "valleyfield",
    "title": "Leisure Skate (Unsupervised)",
@@ -12357,6 +11457,896 @@
    "end": "2027-01-09T21:00",
    "ageMin": 13,
    "ageMax": 17
+  },
+  {
+   "rink": "queensway",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T08:00",
+   "end": "2027-01-10T11:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "trinity-bellwoods",
+   "title": "Leisure Skate (Unsupervised)",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T10:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Leisure Skate (Unsupervised)",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T10:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T10:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "campbell",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T11:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny (Women)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T10:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T10:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "christie-pits",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T12:00",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "high-park",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "rennie",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T12:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "queensway",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T17:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "valleyfield",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T12:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "lambton-kingsway",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T09:00",
+   "end": "2027-01-10T12:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "trinity-bellwoods",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T12:30",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Shinny (Women)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T12:15",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T11:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T12:00",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "buttonwood",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T12:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "dennis-flynn",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "dennis-flynn",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T10:45",
+   "end": "2027-01-10T11:45",
+   "ageMin": 0,
+   "ageMax": 8
+  },
+  {
+   "rink": "campbell",
+   "title": "Shinny: Child",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T11:00",
+   "end": "2027-01-10T13:00",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T11:00",
+   "end": "2027-01-10T12:30",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "queensway",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T11:30",
+   "end": "2027-01-10T13:00",
+   "ageMin": 0,
+   "ageMax": 8
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Shinny: Child",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:00",
+   "end": "2027-01-10T13:30",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "christie-pits",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:00",
+   "end": "2027-01-10T13:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:00",
+   "end": "2027-01-10T16:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "buttonwood",
+   "title": "Leisure Skate (Unsupervised)",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:00",
+   "end": "2027-01-10T20:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "valleyfield",
+   "title": "Leisure Skate (Unsupervised)",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:00",
+   "end": "2027-01-10T20:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "lambton-kingsway",
+   "title": "Leisure Skate (Unsupervised)",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:00",
+   "end": "2027-01-10T20:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:15",
+   "end": "2027-01-10T14:30",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "trinity-bellwoods",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:30",
+   "end": "2027-01-10T14:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:30",
+   "end": "2027-01-10T13:30",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "west-deane",
+   "title": "Shinny: Child (Girls)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T12:45",
+   "end": "2027-01-10T14:00",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "campbell",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:00",
+   "end": "2027-01-10T16:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "christie-pits",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:00",
+   "end": "2027-01-10T15:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "phil-white-arena",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:15",
+   "end": "2027-01-10T15:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:30",
+   "end": "2027-01-10T15:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:30",
+   "end": "2027-01-10T16:30",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "rennie",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:30",
+   "end": "2027-01-10T16:30",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "queensway",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T13:30",
+   "end": "2027-01-10T17:30",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "trinity-bellwoods",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T18:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "westway",
+   "title": "Shinny: Adult (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T15:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "dennis-flynn",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T16:00",
+   "ageMin": 13,
+   "ageMax": 17
+  },
+  {
+   "rink": "prince-of-wales",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T17:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "amesbury-sports-complex",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:15",
+   "end": "2027-01-10T15:45",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:30",
+   "end": "2027-01-10T17:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "central-arena",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:30",
+   "end": "2027-01-10T16:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "west-deane",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:30",
+   "end": "2027-01-10T16:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "downsview-arena",
+   "title": "Leisure Skate: Child with Caregiver",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:45",
+   "end": "2027-01-10T15:30",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "high-park",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T14:45",
+   "end": "2027-01-10T18:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T15:00",
+   "end": "2027-01-10T16:30",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "christie-pits",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T15:00",
+   "end": "2027-01-10T18:00",
+   "ageMin": 6,
+   "ageMax": null
+  },
+  {
+   "rink": "westway",
+   "title": "Shinny: Child",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T15:00",
+   "end": "2027-01-10T16:00",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "mimico-arena",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T15:15",
+   "end": "2027-01-10T16:45",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "downsview-arena",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T15:30",
+   "end": "2027-01-10T17:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "humber-valley",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T15:45",
+   "end": "2027-01-10T18:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "campbell",
+   "title": "Shinny: Early Years with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T16:00",
+   "end": "2027-01-10T17:30",
+   "ageMin": 0,
+   "ageMax": 5
+  },
+  {
+   "rink": "westway",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T16:00",
+   "end": "2027-01-10T17:30",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Shinny: Child with Caregiver",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T16:00",
+   "end": "2027-01-10T17:30",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "west-deane",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T16:00",
+   "end": "2027-01-10T17:15",
+   "ageMin": 13,
+   "ageMax": 17
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Leisure Skate",
+   "activity": "skate",
+   "date": "2027-01-10",
+   "start": "2027-01-10T16:30",
+   "end": "2027-01-10T18:30",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T16:30",
+   "end": "2027-01-10T20:00",
+   "ageMin": 13,
+   "ageMax": 24
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T17:00",
+   "end": "2027-01-10T19:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "west-deane",
+   "title": "Shinny: Child",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T17:15",
+   "end": "2027-01-10T18:30",
+   "ageMin": 6,
+   "ageMax": 8
+  },
+  {
+   "rink": "campbell",
+   "title": "Shinny: Child (Girls)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T17:30",
+   "end": "2027-01-10T19:00",
+   "ageMin": 6,
+   "ageMax": 12
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T17:30",
+   "end": "2027-01-10T19:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "trinity-bellwoods",
+   "title": "Shinny (Women)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T18:00",
+   "end": "2027-01-10T20:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "christie-pits",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T18:00",
+   "end": "2027-01-10T20:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "westway",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T18:00",
+   "end": "2027-01-10T19:30",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "queensway",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T18:00",
+   "end": "2027-01-10T19:30",
+   "ageMin": 13,
+   "ageMax": 17
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T18:30",
+   "end": "2027-01-10T20:00",
+   "ageMin": 13,
+   "ageMax": 18
+  },
+  {
+   "rink": "wallace-emerson",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T19:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "campbell",
+   "title": "Shinny: Youth",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T19:00",
+   "end": "2027-01-10T20:30",
+   "ageMin": 13,
+   "ageMax": 24
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Shinny",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T19:00",
+   "end": "2027-01-10T20:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "trinity-bellwoods",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "cedarvale",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "earlscourt",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "christie-pits",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "westway",
+   "title": "Shinny: Adult (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T21:45",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "buttonwood",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "valleyfield",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "lambton-kingsway",
+   "title": "Shinny (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 0,
+   "ageMax": null
+  },
+  {
+   "rink": "prince-of-wales",
+   "title": "Shinny: Adult (Unsupervised)",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "campbell",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T20:30",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
+  },
+  {
+   "rink": "dufferin-grove",
+   "title": "Shinny: Adult",
+   "activity": "shinny",
+   "date": "2027-01-10",
+   "start": "2027-01-10T21:00",
+   "end": "2027-01-10T22:00",
+   "ageMin": 19,
+   "ageMax": null
   }
  ]
 }
