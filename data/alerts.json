@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:13:22.686Z",
+ "generatedAt": "2026-12-29T20:27:47.155Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
   "campbell": [
@@ -9,6 +9,15 @@
     "comment": "Maintenance/ Repairs",
     "asset": "Campbell Avenue Playground - Outdoor Artificial Ice Rink",
     "posted": "2026-11-28 08:41:04"
+   }
+  ],
+  "westway": [
+   {
+    "status": "notice",
+    "reason": "Ice Conditions",
+    "comment": "ice not safe for skating",
+    "asset": "Westway Outdoor Rink - Outdoor Artificial Ice Rink",
+    "posted": "2026-12-29 15:18:39"
    }
   ],
   "central-arena": [
