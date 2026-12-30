@@ -1,7 +1,16 @@
 {
- "generatedAt": "2026-12-30T16:58:47.030Z",
+ "generatedAt": "2026-12-30T19:53:31.276Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
+  "high-park": [
+   {
+    "status": "notice",
+    "reason": "Hockey Pad Closed, Leisure Open",
+    "comment": "Ice conditions",
+    "asset": "High Park - Outdoor Artificial Ice Rink",
+    "posted": "2026-12-30 13:49:28"
+   }
+  ],
   "campbell": [
    {
     "status": "closed",
@@ -18,6 +27,15 @@
     "comment": "Please be advised that the lobby and change room area may be cooler then it should as we navigate repairs that are underway, We hope for a quick resolution and are working on options. Thank you",
     "asset": "Central Arena - Indoor Ice Rink",
     "posted": "2026-11-16 11:18:36"
+   }
+  ],
+  "dennis-flynn": [
+   {
+    "status": "notice",
+    "reason": null,
+    "comment": null,
+    "asset": "Dennis Flynn Park / Dennis Flynn Park / West Mall Rink - Outdoor Artificial Ice Rink",
+    "posted": "2026-12-30 14:02:47"
    }
   ],
   "weston-lions-arena": [
