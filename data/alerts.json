@@ -1,16 +1,7 @@
 {
- "generatedAt": "2026-12-31T08:34:48.271Z",
+ "generatedAt": "2026-12-31T17:09:35.928Z",
  "source": "https://www.toronto.ca/data/parks/live/skate_allupdates.json",
  "alerts": {
-  "campbell": [
-   {
-    "status": "closed",
-    "reason": "Maintenance/Repairs",
-    "comment": "Scheduled to open Dec 31st for regular skating hours.",
-    "asset": "Campbell Avenue Playground - Outdoor Artificial Ice Rink",
-    "posted": "2026-12-30 11:29:32"
-   }
-  ],
   "central-arena": [
    {
     "status": "notice",
